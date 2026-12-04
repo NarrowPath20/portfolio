@@ -8,12 +8,14 @@ interface ProjectCardProps {
 export function ProjectCard({ project }: ProjectCardProps) {
   return (
     <li className="project-card">
-      <img
-        className="project-card__image"
-        src={project.image}
-        alt={`Screenshot of ${project.name}`}
-        loading="lazy"
-      />
+      {project.image && (
+        <img
+          className="project-card__image"
+          src={project.image}
+          alt={`Screenshot of ${project.name}`}
+          loading="lazy"
+        />
+      )}
       <div className="project-card__content">
         <h3>{project.name}</h3>
         {project.description.map((paragraph, index) => (
