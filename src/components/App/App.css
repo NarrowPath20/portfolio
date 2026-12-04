@@ -1,0 +1,19 @@
+.main {
+  padding-top: var(--header-height);
+}
+
+.section {
+  width: min(1120px, 100% - 2 * var(--page-gutter));
+  margin-inline: auto;
+  padding-block: 48px;
+}
+
+.section h2 {
+  margin: 0;
+}
+
+@media (max-width: 640px) {
+  .section {
+    padding-block: 32px;
+  }
+}

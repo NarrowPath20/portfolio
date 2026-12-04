@@ -1,0 +1,30 @@
+:root {
+  --color-text-primary: #121212;
+  --color-text-secondary: #808080;
+  --color-bg-primary: #ffffff;
+  --color-bg-secondary: #c5e0fc;
+  --color-blue: #3f96f3;
+  --color-hover-secondary: #c5e0fc;
+  --header-height: 72px;
+  --page-gutter: 24px;
+  scroll-padding-top: var(--header-height);
+}
+
+:where(a, button):focus-visible {
+  outline: 2px solid var(--color-text-primary);
+  outline-offset: 4px;
+}
+
+@media (max-width: 640px) {
+  :root {
+    --header-height: 64px;
+    --page-gutter: 16px;
+  }
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  color: var(--color-text-primary);
+  background-color: var(--color-bg-primary);
+}
