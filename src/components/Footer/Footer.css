@@ -1,0 +1,7 @@
+.footer {
+  background-color: var(--color-bg-secondary);
+}
+
+.footer p {
+  margin: 12px 0 24px;
+}
